@@ -1,8 +1,7 @@
-### Manual logging
 Inject `ManualLogger` implementation for manual logging.<br>
 > If execution time is important to you, manual logging with `ManualLogger` is not recommended.
 
-#### Manual
+### Manual
 Expensive calculations may be wrapped into Java 8 `Supplier` interface for lazy initialization.
 ```java
 @Autowired
@@ -20,7 +19,7 @@ void manual() {
  `INFO`             | `INFO  [] r.t.eclair.example.Example.manual - Eager logging: 3.141592653589793`
  `WARN` .. `OFF`    | -
 
-#### Manual level control
+### Manual level control
 Complete example of manual logging with different level settings.
 ```java
 @Autowired
