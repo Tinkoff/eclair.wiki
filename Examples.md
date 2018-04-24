@@ -1,4 +1,3 @@
-## Usage examples
 The examples assume that you are using a standard `SimpleLogger` and that you have the following configuration property:
 ```yaml
 logging.pattern.console: '%-5level [%X] %logger{35} %msg%n'
@@ -10,7 +9,7 @@ All available log levels in order from the most common `TRACE` to the rarest `OF
 TRACE > DEBUG > INFO > WARN > ERROR = FATAL > OFF
 ```
 
-## Content
+### Content
 
 * [Declarative logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples)
   * [Simplest](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#simplest)
