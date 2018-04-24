@@ -1,5 +1,3 @@
-## Features
-
 * events logging detected by Spring AOP: *beginning*, *ending* or *emergency ending* of method execution
 * flexible filtering `Throwable` types for logging
 * configurable verbosity based on the enabled log level
