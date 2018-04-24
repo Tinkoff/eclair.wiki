@@ -21,7 +21,7 @@ TRACE > DEBUG > INFO > WARN > ERROR = FATAL > OFF
   * [Verbosity disabled](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#verbosity-disabled)
   * [Try to print arguments by `JacksonPrinter` as `JSON`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#try-to-print-arguments-by-jacksonprinter-as-json)
   * [Try to print arguments by `Jaxb2Printer` as `XML`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#try-to-print-arguments-by-jaxb2printer-as-xml)
-  * [Separate 'in' and `out` events](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#separate-in-and-out-events)
+  * [Separate `in` and `out` events](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#separate-in-and-out-events)
   * [Error](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#error)
   * [Warning on `DEBUG`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#warning-on-debug)
   * [Filter errors by type](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#filter-errors-by-type)
