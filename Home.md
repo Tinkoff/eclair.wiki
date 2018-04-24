@@ -20,3 +20,7 @@ Add this to your POM.
     <version>0.8.0</version>
 </dependency>
 ```
+
+## Release History
+
+24.04.2018 - 0.8.0 Basic features
