@@ -3,6 +3,10 @@ Eclair - Java Spring library for AOP logging.
 Provides annotations for declarative logging of annotated method execution.
 Includes abstractions for annotations processing, simple implementation and Spring Boot starter with auto-configuration.
 
+## Content
+
+* [Examples](https://github.com/TinkoffCreditSystems/eclair/wiki/Examples)
+
 ## Features
 
 * events logging detected by Spring AOP: *beginning*, *ending* or *emergency ending* of method execution
