@@ -1,6 +1,28 @@
 The left table column shows the configured available logging level for the current method.<br>
 The right column shows a log sample or the specified level.
 
+### Content
+
+* [Simplest](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#simplest)
+* [With thrown exception](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#with-thrown-exception)
+* [Explicit `INFO` level](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#explicit-info-level)
+* [Log as `INFO` if enabled `DEBUG` level](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#log-as-info-if-enabled-debug-level)
+* [Influence of configured level to verbosity](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#influence-of-configured-level-to-verbosity)
+* [Verbosity disabled](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#verbosity-disabled)
+* [Try to print arguments by `JacksonPrinter` as `JSON`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#try-to-print-arguments-by-jacksonprinter-as-json)
+* [Try to print arguments by `Jaxb2Printer` as `XML`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#try-to-print-arguments-by-jaxb2printer-as-xml)
+* [Separate `in` and `out` events](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#separate-in-and-out-events)
+* [Error](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#error)
+* [Warning on `DEBUG`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#warning-on-debug)
+* [Filter errors by type](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#filter-errors-by-type)
+* [The most specific error type](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#the-most-specific-error-type)
+* [Log annotated argument only](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#log-annotated-argument-only)
+* [Specific printer for each argument](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#specific-printer-for-each-argument)
+* [Configured parameter levels](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#configured-parameter-levels)
+* [Mix](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#mix)
+* [Meta-annotation possibilities](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#meta-annotation-possibilities)
+* [Multiple loggers in application](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#multiple-loggers-in-application)
+
 ### Simplest
 `DEBUG` level by default.
 ```java
