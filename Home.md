@@ -6,6 +6,9 @@ Includes abstractions for annotations processing, simple implementation and Spri
 ## Content
 
 * [Examples](https://github.com/TinkoffCreditSystems/eclair/wiki/Examples)
+  * [Declarative logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples)
+  * [Declarative MDC management](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples)
+  * [Manual logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples)
 
 ## Features
 
