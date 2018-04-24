@@ -33,4 +33,7 @@ TRACE > DEBUG > INFO > WARN > ERROR = FATAL > OFF
   * [Meta-annotation possibilities](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#meta-annotation-possibilities)
   * [Multiple loggers in application](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#multiple-loggers-in-application)
 * [Declarative MDC management](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples)
+  * [Common usage](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#common-usage)
+  * [MDC defined by argument](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-argument)
+  * [MDC defined by default](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-default)
 * [Manual logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples)
