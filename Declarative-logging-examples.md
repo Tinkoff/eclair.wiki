@@ -1,9 +1,7 @@
-### Declarative logging
-
 The left table column shows the configured available logging level for the current method.<br>
 The right column shows a log sample or the specified level.
 
-#### Simplest
+### Simplest
 `DEBUG` level by default.
 ```java
 @Log
@@ -15,7 +13,7 @@ void simple() {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.eclair.example.Example.simple >`<br>`DEBUG [] r.t.eclair.example.Example.simple <`
  `INFO` .. `OFF`    | -
 
-#### With thrown exception
+### With thrown exception
 ```java
 @Log
 void simpleError() {
@@ -27,7 +25,7 @@ void simpleError() {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.e.example.Example.simpleError >`<br>`DEBUG [] r.t.e.example.Example.simpleError !`
  `INFO` .. `OFF`    | -
 
-#### Explicit `INFO` level
+### Explicit `INFO` level
 ```java
 @Log(INFO)
 void level() {
@@ -38,7 +36,7 @@ void level() {
  `TRACE` .. `INFO`  | `INFO  [] r.t.eclair.example.Example.level >`<br>`INFO  [] r.t.eclair.example.Example.level <`
  `WARN` .. `OFF`    | -
 
-#### Log as `INFO` if enabled `DEBUG` level
+### Log as `INFO` if enabled `DEBUG` level
 ```java
 @Log(level = INFO, ifEnabled = DEBUG)
 void ifEnabled() {
@@ -49,7 +47,7 @@ void ifEnabled() {
  `TRACE` `DEBUG`    | `INFO  [] r.t.e.example.Example.ifEnabled >`<br>`INFO  [] r.t.e.example.Example.ifEnabled <`
  `INFO` .. `OFF`    | -
 
-#### Influence of configured level to verbosity
+### Influence of configured level to verbosity
 ```java
 @Log(INFO)
 boolean verbose(String s, Integer i, Double d) {
@@ -62,7 +60,7 @@ boolean verbose(String s, Integer i, Double d) {
  `INFO`             | `INFO  [] r.t.eclair.example.Example.verbose >`<br>`INFO  [] r.t.eclair.example.Example.verbose <`
  `WARN` .. `OFF`    | -
 
-#### Verbosity disabled
+### Verbosity disabled
 Arguments and return value are not printed for any level.
 ```java
 @Log(verbose = OFF)
@@ -75,7 +73,7 @@ boolean verboseDisabled(String s, Integer i, Double d) {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.e.e.Example.verboseDisabled >`<br>`DEBUG [] r.t.e.e.Example.verboseDisabled <`
  `INFO` .. `OFF`    | -
 
-#### Try to print arguments by `JacksonPrinter` as `JSON`
+### Try to print arguments by `JacksonPrinter` as `JSON`
 You can specify printer's bean name or alias. Arguments and return values will be serialized with `#toString()` invocation by default. 
 ```java
 @Log(printer = "jacksonPrinter")
@@ -87,7 +85,7 @@ void json(Dto dto, Integer i) {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.eclair.example.Example.json > dto={"i":2,"s":"r"}, i=8`<br>`DEBUG [] r.t.eclair.example.Example.json <`
  `INFO` .. `OFF`    | -
 
-#### Try to print arguments by `Jaxb2Printer` as `XML`
+### Try to print arguments by `Jaxb2Printer` as `XML`
 You can specify printer's bean name or alias.
 ```java
 @Log(printer = "jaxb2Printer")
@@ -99,7 +97,7 @@ void verboseXml(Dto dto, Integer i) {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.eclair.example.Example.xml > dto=<dto><i>4</i><s>k</s></dto>, i=7`<br>`DEBUG [] r.t.eclair.example.Example.xml <`
  `INFO` .. `OFF`    | -
 
-#### Separate `in` and `out` events 
+### Separate `in` and `out` events 
 Logging of `in` and `out` events can be declared separately with own settings.
 ```java
 @Log.in(INFO)
@@ -114,7 +112,7 @@ void inOut(Dto dto, String s, Integer i) {
  `INFO`             | `INFO  [] r.t.eclair.example.Example.inOut >`
  `WARN` .. `OFF`    | -
 
-#### Error
+### Error
 Errors logged on `ERROR` level by default. So it is visible for all levels except `OFF`. 
 ```java
 @Log.error
@@ -127,7 +125,7 @@ void error() {
  `TRACE` .. `FATAL` | `ERROR [] r.t.eclair.example.Example.error ! java.lang.RuntimeException: Something strange happened`<br>`java.lang.RuntimeException: Something strange happened`<br>`	at ru.tinkoff.eclair.example.Example.error(Example.java:0)`<br>..
  `OFF`              | -
 
-#### Warning on `DEBUG`
+### Warning on `DEBUG`
 You may want to log minor error, if `DEBUG` level enabled. 
 ```java
 @Log.error(level = WARN, ifEnabled = DEBUG)
@@ -140,11 +138,11 @@ void warningOnDebug() {
  `TRACE` `DEBUG`    | `WARN  [] r.t.e.e.Example.warningOnDebug ! java.lang.RuntimeException: Something strange happened, but it doesn't matter`<br>`java.lang.RuntimeException: Something strange happened, but it doesn't matter`<br>`	at ru.tinkoff.eclair.example.Example.warningOnDebug(Example.java:0)`<br>..
  `INFO` .. `OFF`    | -
 
-#### Filter errors by type
+### Filter errors by type
 Errors can be filtered multiple times by `ofType` and `exclude` attributes.<br>
 By default `ofType` contains `Throwable.class` and includes all subtypes.<br>
 If the thrown exception matches any of `@Log.error` filters it will be logged according to the settings of the corresponding annotation.  
-##### Annotated method
+#### Annotated method
 ```java
 @Log.error(level = WARN, ofType = {NullPointerException.class, IndexOutOfBoundsException.class})
 @Log.error(exclude = Error.class)
@@ -152,20 +150,20 @@ void filterErrors(Throwable throwable) throws Throwable {
     throw throwable;
 }
 ```
-##### Invocation statement
+#### Invocation statement
 ```java
 filterErrors(new NullPointerException());
 filterErrors(new Exception());
 filterErrors(new Error());
 ```
-##### Result log
+#### Result log
  Enabled level      | Log sample
 --------------------|------------
  `TRACE` .. `WARN`  | `WARN  [] r.t.e.example.Example.filterErrors ! java.lang.NullPointerException`<br>`java.lang.NullPointerException: null`<br>`	at ru.tinkoff.eclair.example.ExampleTest.filterErrors(ExampleTest.java:0)`<br>..<br>`ERROR [] r.t.e.example.Example.filterErrors ! java.lang.Exception`<br>`java.lang.Exception: null`<br>`	at ru.tinkoff.eclair.example.ExampleTest.filterErrors(ExampleTest.java:0)`<br>..
  `ERROR` `FATAL`    | `ERROR [] r.t.e.example.Example.filterErrors ! java.lang.Exception`<br>`java.lang.Exception: null`<br>`	at ru.tinkoff.eclair.example.ExampleTest.filterErrors(ExampleTest.java:0)`<br>..
  `OFF`              | -
 
-#### The most specific error type
+### The most specific error type
 If thrown exception matches to several filters, the most specific parent type will be used.<br>
 `IllegalArgumentException` is child of `Exception` and `RuntimeException` too, but `RuntimeException` is more specific, so `IllegalArgumentException` logged with `WARN` level. 
 ```java
@@ -180,7 +178,7 @@ void mostSpecific() {
  `TRACE` .. `WARN`  | `WARN  [] r.t.e.example.Example.mostSpecific ! java.lang.IllegalArgumentException`<br>`java.lang.IllegalArgumentException: null`<br>`	at ru.tinkoff.eclair.example.Example.mostSpecific(Example.java:0)`<br>..
  `ERROR` .. `OFF`   | -
 
-#### Log annotated argument only
+### Log annotated argument only
 > Note: If method is not annotated, log string will have the highest level among annotated parameters.<br>
 > Note: Parameter name printed for `TRACE` and `DEBUG` levels by default.
 ```java
@@ -193,7 +191,7 @@ void parameter(@Log(INFO) Dto dto, String s, Integer i) {
  `INFO`             | `INFO  [] r.t.e.example.Example.parameter > Dto{i=0, s='u'}`
  `WARN` .. `OFF`    | -
 
-#### Specific printer for each argument
+### Specific printer for each argument
 Printer can has pre- and post-processors for manipulating with data before / after serialization.<br>
 For example `maskJaxb2Printer` is configured with `XPathMasker` post-processor, so all elements matched `//s` expression masked by `********`.
 ```java
@@ -209,7 +207,7 @@ Dto printers(@Log(printer = "maskJaxb2Printer") Dto xml,
  `TRACE` `DEBUG`    | `DEBUG [] r.t.eclair.example.Example.printers > xml=<dto><i>5</i><s>********</s></dto>, json={"i":5,"s":"password"}`<br>`DEBUG [] r.t.eclair.example.Example.printers < <dto><i>5</i><s>********</s></dto>`
  `INFO` .. `OFF`    | -
 
-#### Configured parameter levels
+### Configured parameter levels
 ```java
 @Log.in(INFO)
 void parameterLevels(@Log(INFO) Double d,
@@ -224,7 +222,7 @@ void parameterLevels(@Log(INFO) Double d,
  `INFO`             | `INFO  [] r.t.e.e.Example.parameterLevels > 9.4`
  `WARN` .. `OFF`    | -
 
-#### Mix
+### Mix
 ```java
 @Log.in(INFO)
 @Log.out(level = TRACE, verbose = TRACE)
@@ -244,7 +242,7 @@ Dto mix(@Log(printer = "jaxb2Printer") Dto xml,
  `WARN`             | `WARN  [] r.t.eclair.example.Example.mix ! java.lang.IllegalArgumentException: Something strange happened`<br>`java.lang.IllegalArgumentException: Something strange happened`<br>`	at ru.tinkoff.eclair.example.Example.mix(Example.java:0)`<br>..
  `ERROR` .. `OFF`   | -
 
-#### Meta-annotation possibilities
+### Meta-annotation possibilities
 You can define your own custom annotation to combine several Eclair annotations to one.
 ```java
 @Target({ElementType.METHOD, ElementType.PARAMETER})
@@ -266,7 +264,7 @@ void meta() {
 }
 ```
 
-#### Multiple loggers in application
+### Multiple loggers in application
 You can have several `EclairLogger` implementations in your application context.<br>
 This can be useful for logging various slices of information to different targets.
 > If `logger` attribute not defined, single candidate or `@Primary` bean will be used.
