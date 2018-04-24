@@ -5,11 +5,11 @@ Includes abstractions for annotations processing, simple implementation and Spri
 
 ## Content
 
+* [Features](https://github.com/TinkoffCreditSystems/eclair/wiki/Features)
 * [Examples](https://github.com/TinkoffCreditSystems/eclair/wiki/Examples)
   * [Declarative logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples)
   * [Declarative MDC management](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples)
   * [Manual logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples)
-* [Features](https://github.com/TinkoffCreditSystems/eclair/wiki/Features)
 
 ## Getting started
 Add this to your POM.
@@ -17,6 +17,6 @@ Add this to your POM.
 <dependency>
     <groupId>ru.tinkoff</groupId>
     <artifactId>eclair-spring-boot-starter</artifactId>
-    <version>1.0.0</version>
+    <version>0.8.0</version>
 </dependency>
 ```
