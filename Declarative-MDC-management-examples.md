@@ -6,6 +6,12 @@ Key/value pair defined by annotation automatically cleared after exit from the m
 > Note: MDC is level-insensitive and printed every time.<br>
 > Note: MDC does not guarantee order of elements when printing.
 
+### Content
+
+* [Common usage](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#common-usage)
+* [MDC defined by argument](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-argument)
+* [MDC defined by default](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-default)
+
 ### Common usage
 Before method execution beginning, `@Mdc` annotations will be processed first and after ending cleared last.<br>
 So annotations `@Log` / `@Log.in` / `@Log.out` of the same method will be processed *inside* `@Mdc` processing. 
