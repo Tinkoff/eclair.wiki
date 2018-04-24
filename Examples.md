@@ -13,5 +13,13 @@ TRACE > DEBUG > INFO > WARN > ERROR = FATAL > OFF
 ## Content
 
 * [Declarative logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples)
+  * [Simplest](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#simplest)
+  * [With thrown exception](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#with-thrown-exception)
+  * [Explicit `INFO` level](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#explicit-info-level)
+  * [Log as `INFO` if enabled `DEBUG` level](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#log-as-info-if-enabled-debug-level)
+  * [Influence of configured level to verbosity](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#influence-of-configured-level-to-verbosity)
+  * [Verbosity disabled](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#verbosity-disabled)
+  * [Try to print arguments by `JacksonPrinter` as `JSON`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#try-to-print-arguments-by-jacksonprinter-as-json)
+  * [Try to print arguments by `Jaxb2Printer` as `XML`](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-logging-examples#try-to-print-arguments-by-jaxb2printer-as-xml)
 * [Declarative MDC management](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples)
 * [Manual logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples)
