@@ -37,3 +37,5 @@ TRACE > DEBUG > INFO > WARN > ERROR = FATAL > OFF
   * [MDC defined by argument](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-argument)
   * [MDC defined by default](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-default)
 * [Manual logging](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples)
+  * [Manual](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples#manual)
+  * [Manual level control](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples#manual-level-control)
