@@ -25,4 +25,5 @@ Add this to your POM.
 
 ## Release History
 
-24.04.2018 - 0.8.0 Basic features
+25.04.2018 - `0.8.1` Removed Lombok dependency<br>
+24.04.2018 - `0.8.0` Basic features
