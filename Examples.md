@@ -8,6 +8,7 @@ All available log levels in order from the most common `TRACE` to the rarest `OF
 ```
 TRACE > DEBUG > INFO > WARN > ERROR = FATAL > OFF
 ```
+> Used Spring Boot log levels enum: `org.springframework.boot.logging.LogLevel`
 
 ### Content
 
