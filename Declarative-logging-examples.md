@@ -215,7 +215,7 @@ void parameter(@Log(INFO) Dto dto, String s, Integer i) {
 
 ### Specific printer for each argument
 Printer can has pre- and post-processors for manipulating with data before / after serialization.<br>
-For example `maskJaxb2Printer` is configured with `XPathMasker` post-processor, so all elements matched `//s` expression masked by `********`.
+For example `maskJaxb2Printer` is configured with [`XPathMasker`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/printer/processor/XPathMasker.java) post-processor, so all elements matched `//s` expression masked by `********`.
 ```java
 @Log.out(printer = "maskJaxb2Printer")
 Dto printers(@Log(printer = "maskJaxb2Printer") Dto xml,
