@@ -57,9 +57,9 @@ DEBUG [length=8, dto=Dto{i=12, s='password'}] r.t.e.example.Example.mdcByArgumen
 ```
 
 ### MDC defined by default
-If `key` or `value` of `@Mdc` annotation is empty, it will be synthesized by code meta-data:<br>
-* if `@Mdc` defined above the method with empty `value`, each method's parameter will be saved as MDC entry
-* if `@Mdc` defined above the parameter:
+If `key` or `value` of [`@Mdc`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Mdc.java) annotation is empty, it will be synthesized by code meta-data:<br>
+* if [`@Mdc`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Mdc.java) defined above the method with empty `value`, each method's parameter will be saved as MDC entry
+* if [`@Mdc`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Mdc.java) defined above the parameter:
     * empty `key` will be replaced by annotated parameter name
     * empty `value` will be replaced by annotated parameter value
 ```java
