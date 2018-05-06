@@ -187,7 +187,7 @@ filterErrors(new Error());
 
 ### The most specific error type
 If thrown exception matches to several filters, the most specific parent type will be used.<br>
-`IllegalArgumentException` is child of `Exception` and `RuntimeException` too, but `RuntimeException` is more specific, so `IllegalArgumentException` logged with `WARN` level. 
+[`IllegalArgumentException`](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) is child of [`Exception`](https://docs.oracle.com/javase/8/docs/api/java/lang/Exception.html) and [`RuntimeException`](https://docs.oracle.com/javase/8/docs/api/java/lang/RuntimeException.html) too, but [`RuntimeException`](https://docs.oracle.com/javase/8/docs/api/java/lang/RuntimeException.html) is more specific, so [`IllegalArgumentException`](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html) logged with `WARN` level. 
 ```java
 @Log.error(level = ERROR, ofType = Exception.class)
 @Log.error(level = WARN, ofType = RuntimeException.class)
