@@ -107,7 +107,7 @@ void json(Dto dto, Integer i) {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.eclair.example.Example.json > dto={"i":2,"s":"r"}, i=8`<br>`DEBUG [] r.t.eclair.example.Example.json <`
  `INFO` .. `OFF`    | -
 
-### Try to print arguments by `Jaxb2Printer` as `XML`
+### Try to print arguments by [`Jaxb2Printer`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/printer/Jaxb2Printer.java) as `XML`
 You can specify printer's bean name or alias.
 ```java
 @Log(printer = "jaxb2Printer")
@@ -162,8 +162,8 @@ void warningOnDebug() {
 
 ### Filter errors by type
 Errors can be filtered multiple times by `ofType` and `exclude` attributes.<br>
-By default `ofType` contains `Throwable.class` and includes all subtypes.<br>
-If the thrown exception matches any of `@Log.error` filters it will be logged according to the settings of the corresponding annotation.  
+By default `ofType` contains [`Throwable`](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) and includes all subtypes.<br>
+If the thrown exception matches any of [`@Log.error`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Log.java) filters it will be logged according to the settings of the corresponding annotation.
 #### Annotated method
 ```java
 @Log.error(level = WARN, ofType = {NullPointerException.class, IndexOutOfBoundsException.class})
@@ -287,7 +287,7 @@ void meta() {
 ```
 
 ### Multiple loggers in application
-You can have several `EclairLogger` implementations in your application context.<br>
+You can have several [`EclairLogger`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/logger/EclairLogger.java) implementations in your application context.<br>
 This can be useful for logging various slices of information to different targets.
 > If `logger` attribute not defined, single candidate or `@Primary` bean will be used.
 ```java
