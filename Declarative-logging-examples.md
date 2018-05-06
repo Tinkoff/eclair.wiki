@@ -95,7 +95,7 @@ boolean verboseDisabled(String s, Integer i, Double d) {
  `TRACE` `DEBUG`    | `DEBUG [] r.t.e.e.Example.verboseDisabled >`<br>`DEBUG [] r.t.e.e.Example.verboseDisabled <`
  `INFO` .. `OFF`    | -
 
-### Try to print arguments by `JacksonPrinter` as `JSON`
+### Try to print arguments by [`JacksonPrinter`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/printer/JacksonPrinter.java) as `JSON`
 You can specify printer's bean name or alias. Arguments and return values will be serialized with `#toString()` invocation by default. 
 ```java
 @Log(printer = "jacksonPrinter")
