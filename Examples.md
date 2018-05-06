@@ -1,6 +1,6 @@
-The examples assume that you are using a standard `SimpleLogger` and that you have the following configuration property:
+The examples assume that you are using a standard [`SimpleLogger`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/logger/SimpleLogger.java) and that you have the following configuration property:
 ```yaml
-logging.pattern.console: '%-5level [%X] %logger{35} %msg%n'
+logging.pattern.console: %d{yyyy-MM-dd HH:mm:ss.SSS UTC} [%thread] %-5level [%X] %logger{35} %msg%n
 ```
 All available log levels in order from the most common `TRACE` to the rarest `OFF`:
  * `OFF` deactivates logging completely
