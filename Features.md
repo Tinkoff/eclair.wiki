@@ -1,5 +1,5 @@
 * events logging detected by Spring AOP: *beginning*, *ending* or *emergency ending* of method execution
-* flexible filtering `Throwable` types for logging
+* flexible filtering [`Throwable`](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) types for logging
 * configurable verbosity based on the enabled log level
 * pre-defined printers to log arguments or method return value in different formats:
     * `JSON` (by Jackson)
