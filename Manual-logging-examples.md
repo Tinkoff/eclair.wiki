@@ -1,5 +1,5 @@
-Inject `ManualLogger` implementation for manual logging.<br>
-> If execution time is important to you, manual logging with `ManualLogger` is not recommended.
+Inject [`ManualLogger`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/logger/ManualLogger.java) implementation for manual logging.<br>
+> If execution time is important to you, manual logging with [`ManualLogger`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/logger/ManualLogger.java) is not recommended.
 
 ### Content
 
@@ -7,7 +7,7 @@ Inject `ManualLogger` implementation for manual logging.<br>
 * [Manual level control](https://github.com/TinkoffCreditSystems/eclair/wiki/Manual-logging-examples#manual-level-control)
 
 ### Manual
-Expensive calculations may be wrapped into Java 8 `Supplier` interface for lazy initialization.
+Expensive calculations may be wrapped into [`Supplier`](https://docs.oracle.com/javase/8/docs/api/java/util/function/Supplier.html) for lazy initialization.
 ```java
 @Autowired
 private ManualLogger logger;
