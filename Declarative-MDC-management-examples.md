@@ -1,7 +1,7 @@
 MDC - Mapped Diagnostic Context
 
 Key/value pair defined by annotation automatically cleared after exit from the method.<br>
-`global` MDC is available within `ThreadLocal` scope.<br>
+`global` MDC is available within [`ThreadLocal`](https://docs.oracle.com/javase/8/docs/api/java/lang/ThreadLocal.html) scope.<br>
 `value` attribute can contain SpEL expression and invoke static methods or beans by id from the application context.<br>
 > Note: MDC is level-insensitive and printed every time.<br>
 > Note: MDC does not guarantee order of elements when printing.
@@ -13,8 +13,8 @@ Key/value pair defined by annotation automatically cleared after exit from the m
 * [MDC defined by default](https://github.com/TinkoffCreditSystems/eclair/wiki/Declarative-MDC-management-examples#mdc-defined-by-default)
 
 ### Common usage
-Before method execution beginning, `@Mdc` annotations will be processed first and after ending cleared last.<br>
-So annotations `@Log` / `@Log.in` / `@Log.out` of the same method will be processed *inside* `@Mdc` processing. 
+Before method execution beginning, [`@Mdc`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Mdc.java) annotations will be processed first and after ending cleared last.<br>
+So annotations [`@Log`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Log.java) / [`@Log.in`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Log.java) / [`@Log.out`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Log.java) of the same method will be processed *inside* [`@Mdc`](https://github.com/TinkoffCreditSystems/eclair/blob/master/eclair-core/src/main/java/ru/tinkoff/eclair/annotation/Mdc.java) processing.
 ```java
 @Log
 void outer() {
